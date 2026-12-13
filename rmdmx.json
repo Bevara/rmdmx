@@ -1,0 +1,42 @@
+{
+    "name": "rmdmx",
+    "version": "1.0.0",
+    "description": "RealMedia demultiplexer",
+    "filters": [
+        "rmdmx"
+    ],
+    "help": "This filter demultiplexes the audio of RealMedia files (.ra, .rm, .rma). RealAudio's AC-3 (\"dnet\") is emitted as AC-3 for liba52; Cook, ATRAC3, Sipro, RealAudio AAC and the 14.4/28.8 speech codecs have no decoder here and are skipped with a message.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/rmdmx",
+    "filter_source": {
+        "rmdmx": "dmx_rm.c"
+    },
+    "Format": [
+        "RealAudio",
+        "RealMedia"
+    ],
+    "extension": {
+        "ra": "audio",
+        "rm": "audio",
+        "rma": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "RealMedia container; the AC-3 it carries is decoded by liba52 (AC-3 patents expired 2017)",
+        "checked": "2026-12-13"
+    }
+}
